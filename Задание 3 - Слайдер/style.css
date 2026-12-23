@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #111827; color: white; }
+main { width: min(1000px, 92%); margin: 0 auto; padding: 40px 0; text-align: center; }
+.slider { position: relative; overflow: hidden; border-radius: 22px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35); }
+.track { display: flex; transition: transform 0.6s ease; }
+.slide { position: relative; min-width: 100%; }
+.slide img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.slide p { position: absolute; left: 24px; bottom: 20px; margin: 0; padding: 8px 16px; border-radius: 999px; background: rgba(0, 0, 0, 0.65); font-size: 22px; font-weight: bold; animation: fadeIn 0.6s ease; }
+.arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border: none; border-radius: 50%; background: rgba(0, 0, 0, 0.6); color: white; font-size: 24px; cursor: pointer; }
+.arrow:hover { background: rgba(0, 0, 0, 0.85); }
+.prev { left: 16px; }
+.next { right: 16px; }
+.dots { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
+.dot { width: 13px; height: 13px; padding: 0; border: none; border-radius: 50%; background: #6b7280; cursor: pointer; }
+.dot.active { background: #facc15; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.counter { margin: 12px 0 8px; color: #d1d5db; font-weight: bold; }
+.progress { height: 6px; overflow: hidden; border-radius: 999px; background: #374151; }
+#progress { width: 25%; height: 100%; border-radius: inherit; background: #facc15; transition: width 0.4s ease; }
+.arrow { transition: background 0.2s ease, transform 0.2s ease; }
+.arrow:hover { transform: translateY(-50%) scale(1.06); }
+.dot { transition: background 0.2s ease, transform 0.2s ease; }
+.dot.active { transform: scale(1.25); }
+@media (max-width: 600px) {
+  .slide img { aspect-ratio: 4 / 3; }
+  .arrow { width: 40px; height: 40px; }
+  .slide p { font-size: 18px; left: 14px; bottom: 14px; }
+}

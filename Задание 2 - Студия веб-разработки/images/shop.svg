@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#fdf2f8'/><stop offset='1' stop-color='#dbeafe'/></linearGradient></defs>
+<rect width='800' height='500' fill='url(#bg)'/>
+<rect x='105' y='70' width='590' height='365' rx='30' fill='#ffffff'/><rect x='105' y='70' width='590' height='72' rx='30' fill='#7c3aed'/><rect x='105' y='112' width='590' height='30' fill='#7c3aed'/>
+<text x='145' y='118' font-family='Arial, sans-serif' font-size='30' font-weight='bold' fill='#ffffff'>Магазин одежды</text>
+<g><rect x='145' y='180' width='145' height='170' rx='20' fill='#fce7f3'/><path d='M185 225l32-28 32 28 28 42-35 18v58h-50v-58l-35-18z' fill='#ec4899'/><rect x='170' y='365' width='95' height='16' rx='8' fill='#cbd5e1'/></g>
+<g><rect x='328' y='180' width='145' height='170' rx='20' fill='#dbeafe'/><path d='M365 230h72l18 105h-38l-16-72-16 72h-38z' fill='#2563eb'/><rect x='353' y='365' width='95' height='16' rx='8' fill='#cbd5e1'/></g>
+<g><rect x='510' y='180' width='145' height='170' rx='20' fill='#fef3c7'/><path d='M545 315c35-55 72-62 105-20l-18 38c-28-22-55-18-78 8z' fill='#f59e0b'/><rect x='535' y='365' width='95' height='16' rx='8' fill='#cbd5e1'/></g>
+<circle cx='650' cy='105' r='27' fill='#facc15'/><text x='650' y='116' text-anchor='middle' font-family='Arial, sans-serif' font-size='25' font-weight='bold' fill='#713f12'>3</text>
+</svg>

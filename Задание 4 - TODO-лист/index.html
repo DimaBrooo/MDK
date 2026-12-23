@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>TaskFlow — TODO-лист</title>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<div class='app'>
+<header class='hero'>
+<div>
+<div class='brand'><span class='brand-icon'>✓</span> TaskFlow</div>
+<h1>Задачи под контролем</h1>
+<p>Добавляй, редактируй и выполняй задачи. Все данные сохраняются на сервере в базе SQLite.</p>
+</div>
+<div class='tech-badge'>HTML · CSS · JavaScript<br>Python API · SQLite</div>
+</header>
+<main class='layout'>
+<aside class='panel sidebar'>
+<section class='stats' aria-label='Статистика задач'>
+<div class='stat'><strong id='total-count'>0</strong><span>Всего</span></div>
+<div class='stat'><strong id='active-count'>0</strong><span>Активных</span></div>
+<div class='stat'><strong id='done-count'>0</strong><span>Готово</span></div>
+</section>
+<div class='progress-wrap'>
+<div class='progress-head'><span>Прогресс</span><strong id='progress-text'>0%</strong></div>
+<div class='progress'><div id='progress-bar'></div></div>
+</div>
+<h2>Новая задача</h2>
+<form id='task-form'>
+<label><span>Название *</span><input id='title' type='text' maxlength='120' placeholder='Например: подготовить презентацию' required></label>
+<label><span>Описание</span><textarea id='description' rows='4' maxlength='500' placeholder='Коротко опиши, что нужно сделать'></textarea></label>
+<div class='form-row'>
+<label><span>Приоритет</span><select id='priority'><option value='medium' selected>Средний</option><option value='high'>Высокий</option><option value='low'>Низкий</option></select></label>
+<label><span>Срок</span><input id='due-date' type='date'></label>
+</div>
+<button id='add-button' class='primary-btn' type='submit'>+ Добавить задачу</button>
+</form>
+<p class='hint'>Frontend обращается к REST API, а backend хранит задачи в файле tasks.db.</p>
+</aside>
+<section class='panel tasks-panel'>
+<div class='panel-head'>
+<div><h2>Мои задачи</h2><p id='result-count'>Загрузка...</p></div>
+<button id='clear-completed' class='ghost-btn' type='button'>Удалить выполненные</button>
+</div>
+<div class='toolbar'>
+<input id='search' type='search' placeholder='Поиск по задачам...'>
+<div class='filters' aria-label='Фильтр задач'>
+<button class='filter-btn active' type='button' data-filter='all'>Все</button>
+<button class='filter-btn' type='button' data-filter='active'>Активные</button>
+<button class='filter-btn' type='button' data-filter='completed'>Готовые</button>
+</div>
+<select id='sort' aria-label='Сортировка задач'>
+<option value='newest'>Сначала новые</option>
+<option value='priority'>По приоритету</option>
+<option value='due'>По сроку</option>
+<option value='oldest'>Сначала старые</option>
+</select>
+</div>
+<div id='error-banner' class='error-banner' hidden></div>
+<div id='task-list' class='task-list'></div>
+<div id='empty-state' class='empty-state' hidden>
+<div class='empty-icon'>✓</div>
+<h3 id='empty-title'>Пока пусто</h3>
+<p id='empty-text'>Добавь первую задачу.</p>
+</div>
+</section>
+</main>
+<footer>TaskFlow · данные хранятся локально в SQLite-базе tasks.db</footer>
+</div>
+<div id='edit-modal' class='modal' hidden>
+<div class='modal-card' role='dialog' aria-modal='true' aria-labelledby='edit-heading'>
+<div class='modal-head'><h2 id='edit-heading'>Редактировать задачу</h2><button id='close-modal' class='icon-btn' type='button' aria-label='Закрыть'>×</button></div>
+<form id='edit-form'>
+<label><span>Название *</span><input id='edit-title' type='text' maxlength='120' required></label>
+<label><span>Описание</span><textarea id='edit-description' rows='4' maxlength='500'></textarea></label>
+<div class='form-row'>
+<label><span>Приоритет</span><select id='edit-priority'><option value='medium'>Средний</option><option value='high'>Высокий</option><option value='low'>Низкий</option></select></label>
+<label><span>Срок</span><input id='edit-due-date' type='date'></label>
+</div>
+<div class='modal-actions'><button id='cancel-edit' class='ghost-btn' type='button'>Отмена</button><button id='save-edit' class='primary-btn' type='submit'>Сохранить</button></div>
+</form>
+</div>
+</div>
+<div id='toast' class='toast' aria-live='polite'></div>
+<div id='confetti' class='confetti' aria-hidden='true'></div>
+<script src='script.js'></script>
+</body>
+</html>

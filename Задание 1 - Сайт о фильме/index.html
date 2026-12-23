@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Последний сигнал — главная</title>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<header>
+<div class='logo'>🎬 Последний сигнал</div>
+<nav>
+<a class='active' href='index.html'>Главная</a>
+<a href='plot.html'>Сюжет</a>
+<a href='actors.html'>Актёры</a>
+<a href='schedule.html'>Расписание</a>
+<a href='contact.html'>Обратная связь</a>
+</nav>
+</header>
+<main>
+<section class='hero'>
+<div class='hero-content'>
+<h1>Последний сигнал</h1>
+<p>Фантастический фильм о команде космической станции, которая получает сообщение из будущего и должна изменить судьбу Земли.</p>
+<a class='btn' href='plot.html'>Читать сюжет</a>
+</div>
+<img class='hero-poster' src='images/poster.svg' alt='Постер фильма Последний сигнал с космической станцией и планетой'>
+</section>
+<section class='cards'>
+<div class='card'><h2>Жанр</h2><p>Фантастика, драма, приключения</p></div>
+<div class='card'><h2>Год</h2><p>2026</p></div>
+<div class='card'><h2>Длительность</h2><p>2 часа 10 минут</p></div>
+</section>
+<section class='rating'>
+<h2>Оцените фильм</h2>
+<div class='stars' aria-label='Оценка фильма'>
+<button class='star' type='button' data-value='1' aria-label='1 звезда'>★</button>
+<button class='star' type='button' data-value='2' aria-label='2 звезды'>★</button>
+<button class='star' type='button' data-value='3' aria-label='3 звезды'>★</button>
+<button class='star' type='button' data-value='4' aria-label='4 звезды'>★</button>
+<button class='star' type='button' data-value='5' aria-label='5 звёзд'>★</button>
+</div>
+<p id='rating-result'>Нажмите на звезду, чтобы поставить оценку.</p>
+</section>
+</main>
+<footer>Сайт о вымышленном фильме «Последний сигнал»</footer>
+<script src='script.js'></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Обратная связь</title>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<header>
+<div class='logo'>🎬 Последний сигнал</div>
+<nav>
+<a href='index.html'>Главная</a>
+<a href='plot.html'>Сюжет</a>
+<a href='actors.html'>Актёры</a>
+<a href='schedule.html'>Расписание</a>
+<a class='active' href='contact.html'>Обратная связь</a>
+</nav>
+</header>
+<main>
+<h1>Обратная связь</h1>
+<p>Напишите, понравился ли вам фильм.</p>
+<form>
+<label>Ваше имя<input type='text' required></label>
+<label>Email<input type='email' required></label>
+<label>Сообщение<textarea rows='5' required></textarea></label>
+<button type='submit'>Отправить</button>
+</form>
+<p id='result'></p>
+</main>
+<footer>Сайт о вымышленном фильме «Последний сигнал»</footer>
+<script src='script.js'></script>
+</body>
+</html>

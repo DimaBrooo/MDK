@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#111827'/><stop offset='1' stop-color='#312e81'/></linearGradient><linearGradient id='rocket' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#cbd5e1'/><stop offset='0.5' stop-color='#ffffff'/><stop offset='1' stop-color='#94a3b8'/></linearGradient></defs>
+<rect width='800' height='500' fill='url(#bg)'/>
+<g fill='#ffffff'><circle cx='80' cy='75' r='3'/><circle cx='190' cy='135' r='2'/><circle cx='650' cy='80' r='3'/><circle cx='725' cy='180' r='2'/><circle cx='110' cy='300' r='2'/></g>
+<circle cx='650' cy='385' r='105' fill='#2563eb' opacity='0.9'/><ellipse cx='650' cy='385' rx='155' ry='32' fill='none' stroke='#facc15' stroke-width='7' opacity='0.65' transform='rotate(-14 650 385)'/>
+<g transform='rotate(24 405 240)'>
+<path d='M405 55c58 62 78 145 62 245H343c-16-100 4-183 62-245z' fill='url(#rocket)'/>
+<circle cx='405' cy='175' r='38' fill='#0ea5e9' stroke='#e2e8f0' stroke-width='8'/>
+<path d='M350 260l-78 92 88-22zM460 260l78 92-88-22z' fill='#ef4444'/>
+<path d='M365 300h80l-14 72h-52z' fill='#475569'/>
+<path d='M405 455c-28-42-25-78 0-105 25 27 28 63 0 105z' fill='#f97316'/>
+<path d='M405 425c-14-24-12-45 0-62 12 17 14 38 0 62z' fill='#fde68a'/>
+</g>
+<rect x='82' y='330' width='250' height='92' rx='22' fill='#ffffff' opacity='0.12'/>
+<polyline points='112,390 160,360 205,375 262,332' fill='none' stroke='#22d3ee' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='262' cy='332' r='10' fill='#facc15'/>
+<text x='82' y='125' font-family='Arial, sans-serif' font-size='42' font-weight='bold' fill='#ffffff'>Запуск</text>
+<text x='82' y='172' font-family='Arial, sans-serif' font-size='42' font-weight='bold' fill='#facc15'>продукта</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='675' viewBox='0 0 1200 675'>
+<defs>
+<linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#082f2e'/><stop offset='0.6' stop-color='#0f766e'/><stop offset='1' stop-color='#a7f3d0'/></linearGradient>
+<g id='pine'><rect x='-9' y='120' width='18' height='90' fill='#3f2d20'/><polygon points='0,-150 -72,20 72,20' fill='#14532d'/><polygon points='0,-95 -88,75 88,75' fill='#166534'/><polygon points='0,-35 -102,135 102,135' fill='#15803d'/></g>
+</defs>
+<rect width='1200' height='675' fill='url(#sky)'/>
+<circle cx='980' cy='120' r='92' fill='#fef9c3' opacity='0.25'/>
+<circle cx='980' cy='120' r='54' fill='#fef9c3'/>
+<polygon points='0,430 220,300 430,410 650,285 900,420 1200,320 1200,675 0,675' fill='#064e3b' opacity='0.72'/>
+<g opacity='0.82'><use href='#pine' transform='translate(90 430) scale(0.85)'/><use href='#pine' transform='translate(260 405) scale(1)'/><use href='#pine' transform='translate(470 430) scale(0.8)'/><use href='#pine' transform='translate(690 400) scale(1.05)'/><use href='#pine' transform='translate(920 425) scale(0.9)'/><use href='#pine' transform='translate(1110 405) scale(1)'/></g>
+<rect y='520' width='1200' height='155' fill='#052e22'/>
+<polygon points='520,675 610,520 690,520 820,675' fill='#d6b48a' opacity='0.88'/>
+<g><use href='#pine' transform='translate(105 500) scale(1.25)'/><use href='#pine' transform='translate(330 520) scale(1.45)'/><use href='#pine' transform='translate(875 515) scale(1.4)'/><use href='#pine' transform='translate(1095 495) scale(1.2)'/></g>
+<g fill='#fde68a'><circle cx='210' cy='500' r='5'/><circle cx='455' cy='455' r='4'/><circle cx='760' cy='490' r='5'/><circle cx='985' cy='450' r='4'/><circle cx='610' cy='410' r='3'/></g>
+<ellipse cx='600' cy='500' rx='520' ry='42' fill='#ecfdf5' opacity='0.14'/>
+</svg>

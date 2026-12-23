@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='675' viewBox='0 0 1200 675'>
+<defs>
+<linearGradient id='space' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#020617'/><stop offset='0.65' stop-color='#312e81'/><stop offset='1' stop-color='#9a3412'/></linearGradient>
+<radialGradient id='earth' cx='0.35' cy='0.3' r='0.85'><stop offset='0' stop-color='#bae6fd'/><stop offset='0.5' stop-color='#2563eb'/><stop offset='1' stop-color='#172554'/></radialGradient>
+<clipPath id='windowClip'><circle cx='600' cy='295' r='232'/></clipPath>
+</defs>
+<rect width='1200' height='675' fill='#0f172a'/>
+<g clip-path='url(#windowClip)'>
+<rect x='350' y='40' width='500' height='510' fill='url(#space)'/>
+<g fill='#ffffff'><circle cx='430' cy='130' r='3'/><circle cx='520' cy='90' r='2'/><circle cx='690' cy='120' r='3'/><circle cx='780' cy='210' r='2'/><circle cx='455' cy='285' r='2'/></g>
+<circle cx='735' cy='455' r='190' fill='url(#earth)'/>
+<ellipse cx='735' cy='455' rx='270' ry='52' fill='none' stroke='#facc15' stroke-width='7' opacity='0.55' transform='rotate(-14 735 455)'/>
+<g fill='none' stroke='#facc15' stroke-linecap='round'><path d='M545 205a78 78 0 0 1 110 0' stroke-width='8'/><path d='M515 175a122 122 0 0 1 170 0' stroke-width='7' opacity='0.65'/><path d='M485 145a166 166 0 0 1 230 0' stroke-width='6' opacity='0.4'/></g>
+<circle cx='600' cy='245' r='13' fill='#ef4444'/>
+</g>
+<circle cx='600' cy='295' r='242' fill='none' stroke='#334155' stroke-width='30'/>
+<circle cx='600' cy='295' r='260' fill='none' stroke='#facc15' stroke-width='4' opacity='0.65'/>
+<polygon points='0,0 330,0 245,675 0,675' fill='#111827'/>
+<polygon points='1200,0 870,0 955,675 1200,675' fill='#111827'/>
+<g fill='#1e293b' stroke='#475569' stroke-width='3'><rect x='55' y='120' width='165' height='115' rx='14'/><rect x='980' y='120' width='165' height='115' rx='14'/><rect x='70' y='285' width='135' height='90' rx='12'/><rect x='995' y='285' width='135' height='90' rx='12'/></g>
+<polyline points='75,185 105,185 120,150 140,215 158,170 205,170' fill='none' stroke='#22d3ee' stroke-width='6' stroke-linejoin='round'/>
+<polyline points='1000,185 1030,185 1045,150 1065,215 1083,170 1130,170' fill='none' stroke='#facc15' stroke-width='6' stroke-linejoin='round'/>
+<g fill='#22c55e'><circle cx='95' cy='320' r='9'/><circle cx='135' cy='320' r='9'/><circle cx='1020' cy='320' r='9'/><circle cx='1060' cy='320' r='9'/></g>
+<polygon points='190,675 330,520 870,520 1010,675' fill='#1f2937'/>
+<rect x='405' y='548' width='390' height='82' rx='16' fill='#020617' stroke='#38bdf8' stroke-width='4'/>
+<polyline points='430,590 485,590 510,562 540,618 570,578 620,578 645,600 700,600 725,570 765,590' fill='none' stroke='#facc15' stroke-width='6' stroke-linejoin='round'/>
+<g fill='#020617'><circle cx='335' cy='485' r='48'/><path d='M255 675c8-95 42-140 80-140s72 45 80 140z'/><circle cx='600' cy='470' r='55'/><path d='M505 675c10-110 48-160 95-160s85 50 95 160z'/><circle cx='865' cy='485' r='48'/><path d='M785 675c8-95 42-140 80-140s72 45 80 140z'/></g>
+<text x='600' y='105' text-anchor='middle' font-family='Arial, sans-serif' font-size='28' font-weight='bold' letter-spacing='4' fill='#fde68a'>СИГНАЛ ИЗ БУДУЩЕГО</text>
+</svg>

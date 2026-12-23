@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>ChatFlow — упрощённый чат</title>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<div class='app'>
+<aside class='panel sidebar'>
+<div class='brand'><span class='brand-icon'>💬</span> ChatFlow</div>
+<img class='hero-image' src='images/chat.svg' alt='Иллюстрация чата с сообщениями на телефоне и компьютере'>
+<h1>Чат без обновления страницы</h1>
+<p>Frontend отправляет сообщения на сервер, а новые сообщения получает через long-polling.</p>
+<label><span>Твоё имя</span><input id='username' type='text' maxlength='30' placeholder='Например: Студент'></label>
+<div class='status'><span id='status-dot' class='status-dot'></span><span id='status-text'>Подключение...</span></div>
+<label class='check-label'><input id='auto-reply' type='checkbox' checked> Ответы искусственного интеллекта</label>
+<details class='ai-settings' open>
+<summary>Настройки ИИ</summary>
+<label><span>API-ключ</span><input id='ai-api-key' type='password' autocomplete='off' placeholder='Вставь ключ API'></label>
+<label><span>Модель</span><input id='ai-model' type='text' placeholder='gpt-4o-mini'></label>
+<label><span>Адрес API</span><input id='ai-base-url' type='url' placeholder='https://api.openai.com/v1/chat/completions'></label>
+<p class='hint'>Ключ хранится только в этом браузере и передаётся локальному серверу для запроса к ИИ. Подойдёт OpenAI или другой OpenAI-совместимый API.</p>
+</details>
+<p class='hint'>Открой чат во второй вкладке и отправь сообщение — оно появится в обеих вкладках.</p>
+</aside>
+<main class='panel chat-panel'>
+<header class='chat-head'>
+<div><h2>Общий чат</h2><p>Сообщения хранятся в SQLite-базе chat.db</p></div>
+<span class='badge'>Long-polling</span>
+</header>
+<section id='messages' class='messages' aria-live='polite'>
+<div id='empty-state' class='empty-state'>Загружаем сообщения...</div>
+</section>
+<form id='message-form' class='message-form'>
+<div class='emoji-row'>
+<button class='emoji-btn' type='button' data-emoji='😀'>😀</button>
+<button class='emoji-btn' type='button' data-emoji='👍'>👍</button>
+<button class='emoji-btn' type='button' data-emoji='🔥'>🔥</button>
+<button class='emoji-btn' type='button' data-emoji='🎉'>🎉</button>
+<span id='char-count'>0 / 500</span>
+</div>
+<div class='input-row'>
+<textarea id='message-input' rows='2' maxlength='500' placeholder='Напиши сообщение... Enter — отправить, Shift+Enter — новая строка'></textarea>
+<button id='send-button' class='send-btn' type='submit'>Отправить</button>
+</div>
+</form>
+</main>
+</div>
+<script src='script.js'></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='675' viewBox='0 0 1200 675'>
+<defs>
+<linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#172554'/><stop offset='0.55' stop-color='#7c3aed'/><stop offset='1' stop-color='#fb923c'/></linearGradient>
+<linearGradient id='lake' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#f59e0b'/><stop offset='1' stop-color='#0f172a'/></linearGradient>
+</defs>
+<rect width='1200' height='675' fill='url(#sky)'/>
+<g fill='#ffffff' opacity='0.85'><circle cx='90' cy='70' r='3'/><circle cx='210' cy='130' r='2'/><circle cx='390' cy='60' r='3'/><circle cx='560' cy='110' r='2'/><circle cx='760' cy='55' r='3'/><circle cx='1050' cy='90' r='2'/></g>
+<circle cx='905' cy='190' r='105' fill='#fde68a' opacity='0.28'/>
+<circle cx='905' cy='190' r='68' fill='#fef3c7'/>
+<polygon points='0,520 210,250 390,455 560,210 760,470 930,280 1200,520' fill='#334155' opacity='0.88'/>
+<polygon points='560,210 505,285 545,270 575,300 620,278' fill='#f8fafc'/>
+<polygon points='210,250 165,315 205,300 235,330 270,305' fill='#e2e8f0'/>
+<polygon points='930,280 890,340 925,325 955,350 985,330' fill='#f1f5f9'/>
+<polygon points='0,675 0,500 260,360 470,560 700,390 950,590 1200,450 1200,675' fill='#0f172a'/>
+<rect y='560' width='1200' height='115' fill='url(#lake)' opacity='0.82'/>
+<g stroke='#fde68a' stroke-width='5' stroke-linecap='round' opacity='0.65'><path d='M830 590h150'/><path d='M865 620h90'/><path d='M120 610h180'/><path d='M420 635h230'/></g>
+<ellipse cx='300' cy='500' rx='280' ry='34' fill='#ffffff' opacity='0.16'/>
+<ellipse cx='850' cy='470' rx='330' ry='40' fill='#ffffff' opacity='0.13'/>
+</svg>

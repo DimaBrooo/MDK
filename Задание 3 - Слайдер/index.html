@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Слайдер изображений</title>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<main>
+<h1>Слайдер изображений</h1>
+<div class='slider' id='slider'>
+<div class='track' id='track'>
+<div class='slide'><img src='images/mountain.svg' alt='Горный рассвет над озером'><p>Горный рассвет</p></div>
+<div class='slide'><img src='images/forest.svg' alt='Сосновый лес с тропинкой'><p>Таёжный лес</p></div>
+<div class='slide'><img src='images/city.svg' alt='Вечерний город с освещёнными окнами'><p>Вечерний город</p></div>
+<div class='slide'><img src='images/sea.svg' alt='Парусник в море на закате'><p>Морской закат</p></div>
+</div>
+<button class='arrow prev' id='prev' type='button' aria-label='Предыдущий слайд'>❮</button>
+<button class='arrow next' id='next' type='button' aria-label='Следующий слайд'>❯</button>
+</div>
+<div class='dots' id='dots'></div>
+<p class='counter' id='counter'></p>
+<div class='progress'><div id='progress'></div></div>
+</main>
+<script src='script.js'></script>
+</body>
+</html>
